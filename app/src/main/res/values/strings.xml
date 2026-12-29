@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">Rozpočet</string>
+
+    <!-- Navigácia -->
+    <string name="nav_overview">Prehľad</string>
+    <string name="nav_transactions">Záznamy</string>
+    <string name="nav_charts">Grafy</string>
+    <string name="nav_categories">Kategórie</string>
+
+    <!-- Prihlásenie -->
+    <string name="auth_title">Rozpočet</string>
+    <string name="auth_subtitle">Jasný prehľad o vašich denných, mesačných aj ročných financiách na jednom mieste.</string>
+    <string name="auth_feature_income">Príjmy pohodlne 2× mesačne</string>
+    <string name="auth_feature_expenses">Denné výdavky podľa kategórií</string>
+    <string name="auth_feature_pdf">Prehľadné grafy a export do PDF</string>
+    <string name="auth_sign_in_google">Prihlásiť sa cez Google</string>
+    <string name="auth_privacy_note">Vaše údaje sú bezpečne uložené a viazané výhradne na váš Google účet.</string>
+    <string name="auth_hero_desc">Ilustrácia osobného finančného prehľadu</string>
+
+    <!-- Obdobia -->
+    <string name="period_day">Deň</string>
+    <string name="period_month">Mesiac</string>
+    <string name="period_year">Rok</string>
+    <string name="period_prev_desc">Predchádzajúce obdobie</string>
+    <string name="period_next_desc">Nasledujúce obdobie</string>
+
+    <!-- Prehľad -->
+    <string name="balance_net">Čistý zostatok</string>
+    <string name="label_income">Príjmy</string>
+    <string name="label_expenses">Výdavky</string>
+    <string name="savings_rate_label">Miera úspor</string>
+    <string name="quick_add_expense">+ Výdavok</string>
+    <string name="quick_add_income">+ Príjem</string>
+    <string name="quick_export_pdf">PDF export</string>
+    <string name="monthly_income_tracker_title">Príjmy 2× mesačne</string>
+    <string name="income_slot_1_title">1. príjem</string>
+    <string name="income_slot_2_title">2. príjem</string>
+    <string name="income_slot_missing">Ešte nezadané</string>
+    <string name="income_slot_add">Pridať</string>
+    <string name="recent_transactions">Posledné záznamy</string>
+    <string name="see_all">Zobraziť všetko</string>
+    <string name="empty_transactions_title">Zatiaľ žiadne záznamy</string>
+    <string name="empty_transactions_subtitle">Pridajte svoj prvý príjem alebo denný výdavok tlačidlom nižšie.</string>
+    <string name="expense_breakdown_title">Rozloženie výdavkov</string>
+    <string name="open_charts">Otvoriť grafy</string>
+
+    <!-- Záznamy -->
+    <string name="filter_all">Všetky</string>
+    <string name="search_hint">Hľadať podľa poznámky alebo kategórie…</string>
+    <string name="add_transaction_desc">Pridať nový záznam</string>
+    <string name="delete_confirm_title">Odstrániť záznam?</string>
+    <string name="delete_confirm_body">Tento záznam bude natrvalo odstránený z vašej evidencie.</string>
+    <string name="action_delete">Odstrániť</string>
+    <string name="action_cancel">Zrušiť</string>
+    <string name="action_save">Uložiť</string>
+    <string name="action_edit">Upraviť</string>
+    <string name="action_close">Zavrieť</string>
+    <string name="action_retry">Skúsiť znova</string>
+
+    <!-- Formulár záznamu -->
+    <string name="sheet_new_entry">Nový záznam</string>
+    <string name="sheet_edit_entry">Upraviť záznam</string>
+    <string name="type_expense">Výdavok</string>
+    <string name="type_income">Príjem</string>
+    <string name="field_amount">Suma (€)</string>
+    <string name="field_category">Kategória</string>
+    <string name="field_date">Dátum</string>
+    <string name="field_note">Poznámka (voliteľné)</string>
+    <string name="field_note_placeholder">Napr. Nákup Lidl, lekáreň…</string>
+    <string name="field_income_slot">Zaradenie príjmu</string>
+    <string name="slot_half_1">1. príjem</string>
+    <string name="slot_half_2">2. príjem</string>
+    <string name="slot_other">Iný</string>
+    <string name="save_entry">Uložiť záznam</string>
+    <string name="error_invalid_amount">Zadajte platnú sumu väčšiu ako 0 €.</string>
+    <string name="error_select_category">Vyberte kategóriu.</string>
+    <string name="error_note_too_long">Poznámka môže mať najviac 200 znakov.</string>
+    <string name="new_category_short">+ Nová</string>
+
+    <!-- Grafy -->
+    <string name="charts_donut_title">Výdavky podľa kategórií</string>
+    <string name="charts_comparison_month">Príjmy vs. výdavky (1. a 2. polovica)</string>
+    <string name="charts_comparison_year">Mesačný prehľad roka</string>
+    <string name="charts_comparison_day">Výdavky za posledných 7 dní</string>
+    <string name="charts_stats_title">Kľúčové štatistiky</string>
+    <string name="stat_avg_daily">Priemerný denný výdavok</string>
+    <string name="stat_top_category">Najväčšia kategória</string>
+    <string name="stat_entry_count">Počet záznamov</string>
+    <string name="charts_empty_expenses">V tomto období nie sú žiadne výdavky na zobrazenie grafu.</string>
+    <string name="charts_all_categories">Všetky</string>
+
+    <!-- Kategórie a účet -->
+    <string name="categories_add">Nová kategória</string>
+    <string name="categories_edit">Upraviť kategóriu</string>
+    <string name="category_name_label">Názov kategórie</string>
+    <string name="category_icon_label">Ikona</string>
+    <string name="category_color_label">Farba</string>
+    <string name="category_delete_title">Odstrániť kategóriu?</string>
+    <string name="category_delete_body">Existujúce záznamy ostanú zachované so svojím názvom, no kategória zmizne zo zoznamu.</string>
+    <string name="category_error_name">Zadajte názov kategórie (1 – 40 znakov).</string>
+    <string name="account_title">Účet a synchronizácia</string>
+    <string name="account_synced">Synchronizované v cloude</string>
+    <string name="action_sign_out">Odhlásiť sa</string>
+
+    <!-- PDF Export -->
+    <string name="pdf_export_title">Export do PDF</string>
+    <string name="pdf_export_desc">Vygeneruje prehľadný A4 report so súhrnom, grafom kategórií a kompletným zoznamom záznamov.</string>
+    <string name="pdf_share_button">Zdieľať PDF</string>
+    <string name="pdf_save_button">Uložiť do súboru</string>
+    <string name="pdf_generating">Vytváram PDF report…</string>
+    <string name="pdf_saved_success">PDF report bol úspešne uložený.</string>
+    <string name="pdf_error_generic">Nepodarilo sa vytvoriť PDF report.</string>
+    <string name="pdf_select_period">Vyberte obdobie pre export</string>
+</resources>

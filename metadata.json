@@ -1,0 +1,6 @@
+{
+  "name": "Rozpočet",
+  "description": "Osobná aplikácia na evidenciu denných, mesačných a ročných príjmov a výdavkov s grafickými prehľadmi, kategóriami a exportom do PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

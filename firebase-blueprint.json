@@ -1,0 +1,121 @@
+{
+  "entities": {
+    "Category": {
+      "title": "Category",
+      "description": "User-defined or default income/expense category for Rozpocet",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Category display name (1..40 characters)"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["INCOME", "EXPENSE"],
+          "description": "Whether this category is for income or expenses"
+        },
+        "iconKey": {
+          "type": "string",
+          "description": "Material icon lookup key (1..30 characters)"
+        },
+        "colorHex": {
+          "type": "string",
+          "description": "Hex color string in #RRGGBB format"
+        },
+        "defaultCategory": {
+          "type": "boolean",
+          "description": "True if seeded as a default category"
+        },
+        "sortOrder": {
+          "type": "integer",
+          "description": "Display ordering index (0..10000)"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation timestamp written with FieldValue.serverTimestamp()"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update timestamp written with FieldValue.serverTimestamp()"
+        }
+      },
+      "required": ["name", "type", "iconKey", "colorHex", "defaultCategory", "sortOrder", "createdAt", "updatedAt"]
+    },
+    "Transaction": {
+      "title": "Transaction",
+      "description": "Single income or expense entry tracked daily, monthly, and yearly",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["INCOME", "EXPENSE"],
+          "description": "Transaction type"
+        },
+        "amountCents": {
+          "type": "integer",
+          "description": "Positive monetary amount in euro cents (1..10000000000)"
+        },
+        "categoryId": {
+          "type": "string",
+          "description": "Document ID of the associated category"
+        },
+        "categoryName": {
+          "type": "string",
+          "description": "Denormalized category display name"
+        },
+        "categoryColorHex": {
+          "type": "string",
+          "description": "Denormalized category hex color (#RRGGBB)"
+        },
+        "categoryIconKey": {
+          "type": "string",
+          "description": "Denormalized category icon key"
+        },
+        "note": {
+          "type": "string",
+          "description": "Optional short note or merchant description (0..200 chars)"
+        },
+        "dateKey": {
+          "type": "string",
+          "description": "Calendar date in YYYY-MM-DD format"
+        },
+        "monthKey": {
+          "type": "string",
+          "description": "Calendar month in YYYY-MM format"
+        },
+        "year": {
+          "type": "integer",
+          "description": "Calendar year (2000..2100)"
+        },
+        "slot": {
+          "type": "string",
+          "enum": ["HALF_1", "HALF_2", "OTHER"],
+          "description": "Optional twice-monthly income slot identifier"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation timestamp written with FieldValue.serverTimestamp()"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update timestamp written with FieldValue.serverTimestamp()"
+        }
+      },
+      "required": ["type", "amountCents", "categoryId", "categoryName", "categoryColorHex", "categoryIconKey", "dateKey", "monthKey", "year", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/categories/{categoryId}": {
+      "schema": { "$ref": "Category" },
+      "description": "Private income and expense categories owned by a specific user"
+    },
+    "/users/{userId}/transactions/{transactionId}": {
+      "schema": { "$ref": "Transaction" },
+      "description": "Private income and expense transactions owned by a specific user"
+    }
+  }
+}
